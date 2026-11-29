@@ -1,0 +1,22 @@
+{
+  "name": "Krypton Sovereign Studio",
+  "short_name": "Krypton",
+  "description": "Fusion-based AI creative platform featuring version control, real-time collaboration, and secure project management.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#06b6d4",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/krypton/192/192",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://picsum.photos/seed/krypton/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

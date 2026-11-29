@@ -1,0 +1,11 @@
+{
+  "name": "Nexus AI Studio",
+  "description": "The ultimate combined creative intelligence pipeline, merging Nexus, Slingshot, and DeepMind technologies into a unified studio.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
